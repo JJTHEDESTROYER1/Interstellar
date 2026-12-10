@@ -1,3 +1,6 @@
 [build]
   command = "pnpm build:netlify"
   publish = "dist"
+
+[build.environment]
+  WISP_URL = "wss://gointerstellar.app/wisp/"
